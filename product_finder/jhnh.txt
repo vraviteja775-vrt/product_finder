@@ -1,0 +1,3 @@
+ cd C:\Users\Lav\Desktop\product_finder\product-chatbot
+ .\.venv\Scripts\Activate.ps1
+ python app.py
